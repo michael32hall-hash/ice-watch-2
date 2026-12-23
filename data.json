@@ -5098,7 +5098,7 @@
       "pos": "D",
       "player_id": 8478460,
       "g": 1,
-      "a": 4,
+      "a": 5,
       "pim": 2,
       "ppp": 0,
       "shg": 0,
@@ -23786,7 +23786,7 @@
         "pos": "D",
         "player_id": 8478460,
         "g": 4,
-        "a": 8,
+        "a": 9,
         "pim": 6,
         "ppp": 2,
         "shg": 0,
@@ -43332,7 +43332,7 @@
         "pos": "D",
         "player_id": 8478460,
         "g": 9,
-        "a": 24,
+        "a": 25,
         "pim": 8,
         "ppp": 7,
         "shg": 0,
@@ -307323,7 +307323,7 @@
           },
           {
             "g": 0,
-            "a": 0,
+            "a": 1,
             "pim": 2,
             "ppp": 0,
             "shg": 0,
@@ -584132,7 +584132,7 @@
     "games": [],
     "skaters": [],
     "goalies": [],
-    "updated_at": "2026-12-23T17:51:06.828433+00:00"
+    "updated_at": "2026-12-23T22:26:38.397462+00:00"
   },
   "previous_season": {
     "season_id": 20252026,
@@ -595776,6 +595776,6 @@
     "description": "Completed-game season totals and chronological game logs, with in-progress games stored separately under live. Faceoff wins come from play-by-play and power-play points from NHL scoring-summary credits. Previous-season totals support Ice Watchers waiver graduation. NHL scoring credits for players missing from playerByGameStats are logged and skipped instead of blocking the refresh."
   },
   "waivers": [],
-  "updated_at": "2026-12-23T17:51:06.940634+00:00",
+  "updated_at": "2026-12-23T22:26:38.469564+00:00",
   "timezone": "America/Toronto"
 }
